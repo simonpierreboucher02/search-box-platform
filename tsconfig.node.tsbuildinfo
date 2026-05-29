@@ -1,0 +1,1 @@
+{"root":["./vite.config.ts","./scripts/build-embedding-index.ts","./scripts/content-core.ts","./scripts/generate-keyword-index.ts","./scripts/generate-public-fetch.ts","./scripts/refresh-all.ts","./scripts/scan-content.ts","./scripts/validate-content.ts","./src/lib/types.ts"],"version":"5.9.3"}

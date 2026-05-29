@@ -1,0 +1,49 @@
+{
+  "name": "openapk-platform",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "SearchBox — agent-ready Markdown documentation platform.",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run validate && npm run scan && npm run generate:fetch && npm run generate:keyword && tsc -b && vite build",
+    "preview": "vite preview",
+    "scan": "tsx scripts/scan-content.ts",
+    "validate": "tsx scripts/validate-content.ts",
+    "generate:fetch": "tsx scripts/generate-public-fetch.ts",
+    "generate:keyword": "tsx scripts/generate-keyword-index.ts",
+    "embeddings:build": "tsx scripts/build-embedding-index.ts",
+    "refresh:all": "tsx scripts/refresh-all.ts",
+    "search:server": "cd server && uvicorn main:app --reload --port 8787"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.453.0",
+    "minisearch": "^7.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^9.0.1",
+    "react-router-dom": "^6.27.0",
+    "rehype-autolink-headings": "^7.1.0",
+    "rehype-slug": "^6.0.0",
+    "remark-gfm": "^4.0.0",
+    "tailwind-merge": "^2.5.4"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^22.8.1",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "autoprefixer": "^10.4.20",
+    "fast-glob": "^3.3.2",
+    "fs-extra": "^11.2.0",
+    "gray-matter": "^4.0.3",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10",
+    "zod": "^3.23.8"
+  }
+}
